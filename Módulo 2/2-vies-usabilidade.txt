@@ -1,0 +1,28 @@
+Identificar Viés ao Entrevistar Participantes
+
+    Viés implícito/ inconsistente:
+        coleção de atitudes e estereótipos que associamos às pessoas sem nosso conhecimento consciente
+
+    Efeito da posição serial:
+        viés psicológico que afirma que, quando recebem uma lista de itens, é mais provável que se lembrem dos primeiros
+            e dos últimos, enuqnto os itens do meio tendem a ficar confusos.
+
+    Viés de simpatia:
+        descreve a tendência das pessoas de concordarem com quem gostam para mantem uma conversa sem confronto.
+
+    Desejabilidade social:
+        desceve a tendênciadas pessoas reponderem às perguntas de uma forma que seja vista favoravelmente por outras pessoas.
+
+            Como Reduzir Viés nas entrevistas:
+
+                Identificar e admitir seus próprios pré-conceitos e preconceitos
+                Encontrar participantes de uma amostra representativa
+                Defina previamente os critérios de pesquisa
+                Formule as perguntas da entrevista com cuidado
+                Permita que os participantes se espressem plenamente e com suas próprias palavras
+                Esteja atento a sua linguagem corporal
+
+Use Métodos de Anotações Durante oos Estudos de Usabilidade
+
+    Fazer anotações permite capturar qualquer ideia que você tenha durante o estudo de Usabilidade
+    

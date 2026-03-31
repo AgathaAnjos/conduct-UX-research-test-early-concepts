@@ -1,0 +1,63 @@
+Taxa de conversão: Mede a porcentagem de usuários que concluem uma ação desejada
+
+Registro de dados: Documentar seu estudo e seus resultados de forma consistente com os padrões de pesquisa de UX
+
+Armazenamento de dados: Garanta que os dados sejam mantidos em um local seguro contra hackers e danos físicos
+
+Retenção de dados: Por quanto tempo você mantém os dados da pesquisa
+
+Desidentificação: Remoção de qualquer informação de identificação dos dados coletados de um usuário
+
+durante um estudo de pesquisa
+
+Taxas de abandono: O número de usuários que abandonam a experiência
+
+Pesquisa de design: Ajuda os designers de produção a entender como construir o produto
+
+Pesquisa de base: Ajuda os designers de produto a entender por que ou se devem criar o produto e a entender melhor o problema do usuário que estão tentando resolver
+
+Indicadores principais de desempenho (KPIs): Medidas críticas de progresso em direção a uma meta final
+
+Metodologia: As etapas a serem seguidas para realizar pesquisas, coletar dados e analisar dados
+
+Acordo de não divulgação (NDA): Um contrato que dá a uma parte proteção legal contra
+
+outra parte roubar suas ideias ou revelar informações proprietárias antes do lançamento de um produto
+
+lançamento
+
+Informações de identificação pessoal (PII): Detalhes específicos que podem ser usados para identificar um usuário
+
+Partes interessadas no projeto: Pessoas que estão envolvidas no projeto ou que serão afetadas por seus
+
+resultados
+
+Pesquisa pós-lançamento: Ajuda os designers de produto a entender se o produto funcionou como esperado.
+
+Pesquisa de divulgação: Concentra-se em observações sobre por que e como as coisas acontecem
+
+Pesquisa quantitativa: Concentra-se em dados que podem ser coletados por meio de contagem ou medição
+
+Estudo de pesquisa: Um exame passo a passo de um grupo de usuários e suas necessidades, que acrescenta
+
+contexto realista ao processamento do design
+
+Informações sensíveis de identificação pessoal: Dados que, se perdidos, comprometidos ou roubados, podem causar danos financeiros, constrangimento ou discriminação aos usuários
+
+Escalabilidade do sistema (SUS): Um questionário que mede a Usabilidade dos projetos
+
+Tempo na tarefa: A quantidade de tempo que um usuário leva para concluir uma tarefa
+
+Estudo de usabilidade: Um método de pesquisa que avalia a facilidade com que os participantes realizam
+
+tarefas principais em um design
+
+Uso de navegação vs. pesquisa: O número de pessoas que usam a navegação de um site ou aplicativo,
+
+em comparação com o número de pessoas que usam a função de pesquisa
+
+Taxas de erros do usuário: Indicam as partes de um design que fazem com que os usuários cometam erros
+
+Populações vulneráveis: Grupos de pessoas que têm capacidade limitada de fornecer seu consentimento ou
+
+têm preocupações especiais com a privacidade

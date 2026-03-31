@@ -1,0 +1,114 @@
+Crie um Plano de Pesquisa de UX
+
+    Sete elementos de um plano de pesquisa:
+
+        Contexto do projeto:
+            estabelecer um contexto do projeto coloca todos na mesma página desde o início do estudo, pois todos precisam compreender a
+                história que antecedeu a situação atual
+            mostra que você entende o porque está pesquisa esta sendo realizada, promovendo confiança
+                
+                ao escrever o contexto:
+                    identifique os sinais que indicaram que a pesquisa era necessária (liste-os, se necessário)
+                    descreva qualquer pesquisa anterior que tenha sido conduzida ou soluções que tenham sido testadas
+                    liste os insights que a pesquisa gerará
+                                |--> insights => observação sobre pessoas que ajuda você a entender o usuário ou suas necessidades
+                                                    a partir de novas perspectivas, usando uma linguagem simples
+
+                responde a pergunta:
+                    o que o levou a realizar essa pesquisa?
+
+        Metas/ objetivos de pesquisa:
+            ajudam a entender qual é o panorama geral de fazer essa pesquisa, elas conduzem todo o estudo
+
+                é dividida em três:
+                    início do projeto/ pesquisa de base => ajuda a entender o porque ou se deve criar o produto
+                    durante o processo/ pesquisa de design => ajuda a como criar o produto
+                    pós lançamento/ pesquisa de lançamento => ajuda a entender se o produto funcionou conforme o esperado
+
+                responde a perguntas:
+                    quais problemas de design você está tentando resolver?
+                    como os resultados de pesquisa afetarão as decisões de design?
+
+        Perguntas de pesquisa:
+            são as perguntas que devem estar alinhadas aos objetivos de sua pesquisa, orientando sua pesquisa e fornecem foco,
+                sendo o principal ponto para a apresentação da pesquisa
+            a maneira que escreve as perguntas define se são qualitativas (observações) ou quantitativas (números)
+
+                certifique-se de que suas perguntas sejam:
+                    acionáveis, de modo que seja fácil identificar uma maneira clara de responder
+                    específicas, para gerar dados significativos
+                    sejam neutras, para que não pareçam que você está pressupondo uma resposta específica para a pergunta
+                    metodológica, para ver se são qualitativas ou quantitativas
+
+                responde a perguntas:
+                    quais são as perguntas que a pesquisa está tentando responder?
+                    
+        Indicadores-chave de desempenho (KPI's):
+            os principais indicadores de desempenho são medidas críticas do progresso em direção a uma meta final
+
+                seis KPI's que podem ajudar:
+                    tempo na tarefa:
+                        mede quanto tempo o usuário leva para terminar uma tarefa, menos tempo é melhor
+
+                    uso de navegação x pesquisa:
+                        indica o número de pessoas que usam sites ou app's de navegação comparado com o número de pesssoas
+                            que usam a funcionalidade de pesquisa
+
+                    taxa de erro do usuário:
+                        indica as partes de um design que faz com que os usuário cometam erros
+
+                    taxa de desistência:
+                        mostram quantos usuários abandonam a experiência/ usar o projeto
+
+                    taxa de conversão:
+                        mede a porcentagem de usuários que terminaram uma ação
+
+                    escala de usabalidade do sistema (SUS):
+                        questionário para medir a usabilidade do projeto
+
+                responde a pergunta:
+                    como você pode medir seu progresso em direção à meta de pesquisa?
+
+        Metodologia:
+            são documentadas as etapas que você tomará para conduzir sua pesquisa
+
+                porque a metodologia é importante:
+                    listará os procedimentos que usará ao coletar as informações necessárias para responder as perguntas de pesquisa
+                        (hora, local, quem conduzirá, etc)
+                    informa às partes interessadas o que acontecerá durante a entrevista (duraçaõ, onde será realizado, etc), além
+                        de dar mais confiança nso resultados do estudo, aumentando a probabilidade de agirem de acordo com suas sugestões
+                    fornece detalhes de que outros pesquisadores precisam repetir no futuro, pois ela é documentada de forma que 
+                        possa ser reutilizada
+            
+                responde a pergunta:
+                    como você coletará dados e como analisará os dados depois de obtê-los?
+
+        Participantes:
+            os participantes selecionados devem ser representativos de todos os usuários, não apenas um grupo seleto
+            deve-se detalhar as características, para evitar o viés amostral 
+
+                responde a perguntas:
+                    quem você pesquisará?
+                    quais características os participantes tem?
+
+        Escrever o roteiro das perguntas/ guia de discussão:
+            essas perguntas devem ser específicas ao falar sobre os KPI's que você está tentando medir
+            servem para não esquecer nada e manter a linguagem consistente com os Participantes
+
+                dicas:
+                    use o mesmo conjuto de perguntas para cada entrevista
+                    faça perguntas abertas (como você se sentiu?, etc)
+                    incentive a colaboração (conte-me mais sobre isso)
+                    faça a mesma pergunta de diferentes ângulos 
+                    não mencione outros participantes
+                    não faça perguntas importantes (foi fácil encontrar o carrinho de comprar?)  
+
+                responde a perguntas:
+                    você encontrou algum desafio durante o processo?
+
+                        exemplo de plano de pesquisa:
+                            https://docs.google.com/document/d/1wPiVGs7a3CO1FUD0e8l6hPHwHVLTmA3bJbhKJaRbWR8/template/preview
+                    
+                        modelo de plano de pesquisa:
+                            https://docs.google.com/document/d/1toX54uaOnCQPPjAb1-a7QPRzpgg1aAt6oezOEjnyjQQ/template/preview
+

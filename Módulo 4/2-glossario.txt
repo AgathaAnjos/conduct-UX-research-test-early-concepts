@@ -1,0 +1,7 @@
+Apresentação: Um grupo de slides em que cada slide contém novas informações
+
+Contexto do projeto: fornece uma descrição sobre o contexto do estudo, incluindo o motivo pelo qual os insights foram necessários e o impacto que terão nas decisões a serem tomadas
+
+Relatório de pesquisa: Um documento com menos recursos visuais que contém as mesmas informações da apresentação
+
+Estudo de pesquisa: Um exame passo a passo de um grupo de usuários e suas necessidades, o que acrescenta um contexto realista ao processamento do design

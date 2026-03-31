@@ -1,0 +1,31 @@
+Respeitar os Dados e a Privacidade dos Usuários
+
+    Por questões éticas, deve-se sempre agir com integriadde, e isso inclui proteger a privacidade dos usuários, existem
+        as leis de privacidade e ética, e se não cumprir está quebrando as leis, para evitar hackers e proteger a marca,
+        garantindo uma boa visão dela para os usuários.
+
+    Quais dados devem ser protegidos:
+        informações de identificação pessoal (PII):
+            é composto por detalhes específicos que podem ser usados para identificar um usuário, issi inclui nome, endereço,
+                email e número de telefone.
+
+        informações sensíveis de identificação pessoal (SPII):
+            são dados que se perdidos, comprometidos ou roubados podem causar danos financeiros ou contrangimento a seus usuários
+                ou potencialmente levar à discriminação, isso inclui números de previdência social, RG, CPF, contas financeiras,
+                data de nascimento, raça, status de deficiência, gênero, orientação sexual, histórico criminal, informações médicas.
+
+    Como evitar:
+        informe aos usuários/ participantes quais dados estão sendo coletados
+        colete apenas dados que são absolutamente essenciais para seu estudo
+        obtenha o conscentimento ativo para que os dados sejam coletados e utilizados (termo de conscentimento)
+        forneça detalhes de como seram usadas as informações dos participantes
+        permita que os usuários se retirem a qualquer momento (escrito, verbalmente ou não comparecendo)
+        informe quem terá acesso aos dados
+        explique claramente como irá armazenar e excluir após o estudo
+
+    
+
+
+
+
+    

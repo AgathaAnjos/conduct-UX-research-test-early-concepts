@@ -1,0 +1,52 @@
+Realizar um Estudo de Usabilidade
+
+    Os estudos de usabilidade são um método de pesquisa que avalia a facilidade com que os participantes concluem as 
+        principais tarefas de um design.
+
+    Pode-se realizar um estudo de usabilidade quando tiver ums ideia inicial, como um protótipo lo-fi que seja apenas um
+        pouco interativo, frequentemente chamado de teste de conceito.
+
+    É possível usar quando o projeto já estievr completo, para testar ou alterar algo.
+
+    Tipos de estudo:
+        Estudo de usabilidade moderado:
+            o moderador orienta o participante durante o estudo, permitindo a realização de perguntas específicas e acompanhe
+                em tempo real para saber mais
+
+                    limitações:
+                        moderador pode influênciar o participante 
+                        menos flexivel
+
+        Estudo de usabilidade não moderados:
+            fornecem uma lista de tarefas que devem ser complestas, os participantes testam os protótipos sem orientação 
+                humana, normalmente o estudo é gravado em vídeo e a equipe analisa o resultado, permite que seja realizadoem
+                qualquer lugar e horário, dando mais visibilidade para aqueles que possuem dificuldades em se locomover até
+                o local.
+
+                    limitações:
+                        não há ajuda de um moderador
+                        não dá a oportunidade de fazer perguntas em tempo real
+                        pouco ou nenhum controle do ambiente
+
+        Técnicas para um estudos:
+            faça perguntas abertas
+            faça perguntas de acompanhamento/ complementares
+            resumir a resposta para confirmar
+
+        Práticas recomendadas:
+            faça com que o participante se sinta à vontade
+            agradeça sua participação
+            use uma linguagem que priorize as pessoas
+            não pule a papelada, documentos e contrato de confidencialidade
+            tenha um acomunicação clara
+            explique o foco do estudo
+            use o mesmo conjunto de perguntas para todos os participantesfaça perguntas abertas
+            incentive a colaboração
+
+
+
+
+                   
+            
+        
+        

@@ -1,0 +1,60 @@
+Compreender os Métodos de Compartilhamento de Pesquisa
+
+    Apresentação:
+        sendo a forma mais comum e usada para compartilhar seus insigths, consiste em 15 a 20 slides dividido em 4 sessões:
+            1° => detalhes do estudo
+            2° => temas
+            3° => idéias e recomendações
+            4° => apêndice
+
+            slides:
+                1° => capa com os nomes dos envolvidos, data, nome do projeto e logo
+                2° => sumário
+                3° => detalhes do estudo
+                    4° => contexto do projeto explica o que levou a realiza essa pesquisa incluindo porque os insigths foram necessários
+                            e qual impacto que eles terão nas decisões tomadas
+                    5° => estude os detalhes em colunas, perguntas de pesuisa, perticipantes e suas características e metodologia
+                    6° => simulação de protótipo
+                7° => temas 
+                    8° => cada tema seu próprio slide, listado na parte superior do slide, como um título incluindo 
+                            captura de tela do protótipo
+                            sitação de um participante que apóia o tema
+                            dados para comprovar evidências
+                9° => resumo e recomendações
+                    10° => deve-se priorizar seus insigths do mais urgente ao menos urgente
+                            PO = devem ser corrigidos para que o produto funcione
+                            P1 = pontos de melhoria que não interveem diretamente no uso do produto
+                            P2 => revisões dos insigths, divisão para prioridade
+                    11° => geralmente são escritas 3 recomendações, para que as partes interessadas tomem como base sobre
+                            o produto
+                    12° => apêndice com dados extras pelo qual seu público faça perguntas (opcional)
+                    13° => agradecimento
+            
+            dicas para apresentar:
+                fale clare e lentamente
+                permita pausas
+                faça contato visual
+                seja conciso
+                tenha uma linguagem corporal confiante
+
+            como lidar com perguntas e ojeções:
+                conheça seu material
+                use uma narrativa para reforçar seus insigths
+                não fique na defensiva
+                seja conciso
+                não se apresse em responder
+
+            dicas adicionais:
+                conhaça seu público
+                forneça uma visão geral
+                conte uma história
+                mostre os dados
+                menos é mais quando se trata de textos
+                forneça recomendaçõespara as próximas etapas
+                deixe tempo para as perguntas
+
+    Relatório de pesquisa:
+        documento com menos elementos visuais contendo as mesmas informações da Apresentação, podendo ser feito usando 
+            ferramentas como google docs, word, etc..
+        geralmente colocam o resumo dos insigths e recomendações antes dos insigths detalhados, permitindo que as partes
+            interessadas leiam rapidamente as informações acionáveis.

@@ -1,0 +1,52 @@
+Planejamento de Estudo de Pesquisa de UX
+
+    A pesquisa deve ocorrer em cada fase do design.
+
+    Pesquisa na fase de teste:
+        Esse tipo de teste é chamado de teste de aceitação do usuário e significa que os designers de UX querem ver como os 
+            usuários da vida real reagem ao design de UX do produto final.
+
+        Quando um produto está pronto para ser lançado (ou entrar em operação), ele pode - e deve - passar por iterações, isso
+            significa realizar pesquisas, na forma de testes com usuários, para determinar como os usuários veem e usam o produto,
+            mesmo nesse estágio final do processo, o design pode ser ajustado e iterado com base no feedback do teste do usuário,
+            a pesquisa durante a fase de teste ajuda os designers de UX a refinar o design para ajudar a proporcionar aos usuários 
+            finais a melhor experiência possível.
+        
+    Benefícios da pesquisa na fase de teste:
+        O teste do protótipo pode ajudar a refinar as ideias e o design, antes de finalizar a interface do usuário pois ao 
+            realizar pesquisas e testes quando o produto está em forma de protótipo, a equipe de design de UX pode economizar 
+            tempo fazendo mudanças antes do desenvolvimento, alem de poder iterar os designs com base no feedback do usuário.
+
+    Tipos de pesquisa da fase de teste:
+        Teste de aceitação do usuário (UAT):
+            O UAT determina se o produto faz o que foi projetado para fazer.
+
+        Teste de garantia de qualidade (QA):
+            Examina o produto em busca de erros indesejados e testa se tudo funciona como planejado, caso seja encontrado algum
+                tipo de erro, deve-se mandar um relatório à equipe de desenvolvimento alertando o erro.
+
+        Avaliação de acessibilidade:
+            garante que todos os aspectos do produto estejam de acordo com os padrões de acessibilidade
+                (essa avaliação pode fazer parte do teste de controle de qualidade)
+
+    Estrutura da pesquisa na fase de teste:
+        Participantes do teste:
+            deve-se reunir participantes da demografia que foi definida como os usuários-alvo 
+                (serviços como usertesting.com podem ser úteis)
+
+        Local do teste:
+            pode ser realizado em um laboratório onde os sujeitos do teste podem ser observados pessoalmente pela equipe de design de UX.
+
+        Questionários:
+            podem ser usados para obter feedback do usuário, no questionário, os sujeitos do teste podem ser solicitados a 
+                realizar tarefas específicas no produto, podendo também incluir perguntas gerais.
+
+    Linguagem e Comunicação:
+         A linguagem é a ferramenta primária que você usará para coletar dados, criar relacionamentos com os participantes do estudo de 
+            pesquisa, relatar os resultados da pesquisa para a sua Equipe e representar os usuários para os quais você está projetando,
+            usar uma linguagem apropriada ao contexto pode ajudá-lo a entender melhor as perspectivas e os valores exclusivos dos participantes
+            
+
+        
+
+        

@@ -1,0 +1,32 @@
+Fazer Insights a Partir de Observações
+
+    Quando se sintetiza algo, você combina ideias para chegar a conclussões, agrupando dados em temas para encontrar
+        insights que melhorem a compreenssão dos usuários e de suas necessidades.
+
+    Depois de descobrir os insights, é necessário iterar (revisar o design original para criar umanova versão nova e aprimorada)
+
+    Desenvolvimento de insights:
+        em apenas quatro etapas é possível tranformar observações da pesquisa em insights acionaveis:
+
+            1° => reunir todos os dados do estudo de usabilidade e as notas em um só lugar
+
+            2° => organize os dados reunidos
+                    diagrama de afinidade:
+                        é um método de síntese que organiza e agrupa os dados em grupos com temas ou relacionamentos comuns
+                            crie notas adesivas
+                            coloque-as em grupos, até que não haja amis nenhuma nota que seja relevante
+                            faça uma revisão
+                                pode fazer em plataformas de kanbam (trello, jira, etc.)
+
+            3° => encontre temas nos dados, temas comuns entre os participantes
+
+            4° => crie idéias para cada tema
+                    insights sólidos são baseados em dados reais
+                    idéias sólidas precisam responder as perguntas feitas no estudo de pesquisa
+                    idéias fortes devem ser fáceis de entender, com uma linguagem de fácil compreenssão
+                    insights sólidos aumentam a empatia com a experiência do usuário
+                    insights sólidos inspiram ações diretas para uma solução de design
+
+    Diferença entre a pesquisa tradicional e a pesquisa de campo:
+        pesquisa tradicional => concentra-se na coleta de feedback e na Compilação de Dados.
+        pesquisa de campo => se concentra na coleta de observações em primeira mão, como áudio, vídeo e experiências pessoais
